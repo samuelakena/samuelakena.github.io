@@ -2,157 +2,530 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>samuelakena</title>
-
-    <!-- Font Awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
-      integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Samuel Akena | Quality Assurance Team Lead, Kampala</title>
+    <meta
+      name="description"
+      content="Samuel Akena is a Quality Assurance Team Lead in Kampala with six years of IT service desk experience in ServiceNow, ITIL and Active Directory. He audits support quality, runs calibration and trains agents."
     />
-
-    <!-- CSS Stylesheets -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
-      crossorigin="anonymous"
+    <meta name="theme-color" content="#071120" />
+    <meta property="og:title" content="Samuel Akena | Quality Assurance Team Lead" />
+    <meta
+      property="og:description"
+      content="Raised a 13-agent team's quality score from 80% to 95%. Six years on IT service desks across Hungary and India."
     />
-    <link rel="stylesheet" href="/css/styles.css" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
 
-    <!-- Bootstrap Scripts -->
-
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-      crossorigin="anonymous"
-    ></script>
-
-    <script
-      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
-      integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
-      crossorigin="anonymous"
-    ></script>
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
-      integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
-      crossorigin="anonymous"
-    ></script>
-
-    <!-- Google fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/main.js" defer></script>
   </head>
+
   <body>
-    <section id="title">
-      <div class="container-fluid">
-        <nav class="navbar navbar-expand-lg navbar-light">
-          <a class="navbar-brand" href="/index.html">
-            <img class="brand-image" src="/images/sammy.png" alt="sammy" />
-            samuel akena</a
-          >
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarNav"
-            aria-controls="navbarNav"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-              <li class="nav-item">
-                <a class="nav-link" href="#about">About</a>
+    <!-- Icon sprite -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+      <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+    </svg>
+
+    <a class="skip-link" href="#about">Skip to content</a>
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top">
+          <span class="brand-name">Samuel <span>Akena</span></span>
+          <span class="brand-sub">Quality Assurance Team Lead</span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          Menu
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">What I do</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="nav-cta">
+              <a href="Samuel_Akena_Resume.pdf" download>Download CV</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="top" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="hello">Hello, I’m</p>
+            <h1>Samuel Akena</h1>
+            <p class="hero-role">Quality Assurance Team Lead</p>
+            <p class="hero-lede">
+              I audit calls, chats and emails, coach agents with evidence, and
+              train new hires, so customers get the same good support every
+              time.
+            </p>
+            <p class="hero-actions">
+              <a class="btn btn-primary" href="#experience">
+                View my experience
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
+              <a class="btn btn-outline" href="#contact">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+                Contact me
+              </a>
+            </p>
+            <div class="worked-with">
+              <p>Worked with</p>
+              <ul>
+                <li>Fido</li>
+                <li>Tata Consultancy Services</li>
+                <li>AIESEC</li>
+                <li>Norec</li>
+              </ul>
+            </div>
+          </div>
+
+          <img
+            class="hero-photo"
+            src="images/samuel-cutout.webp"
+            alt="Samuel Akena in a dark suit and striped tie"
+            width="560"
+            height="821"
+          />
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section">
+        <div class="container about-grid">
+          <div class="about-copy">
+            <p class="eyebrow">About me</p>
+            <h2>Frontline support, with a quality auditor’s eye</h2>
+            <p>
+              I spent six years at Tata Consultancy Services in Hungary and
+              India, resolving 30+ incidents a day on the IT service desk while
+              keeping SLA compliance above 90%. I work in ServiceNow, follow
+              ITIL-aligned incident management and administer Active
+              Directory, with zero security or audit findings.
+            </p>
+            <p>
+              Today I lead quality at Fido in Kampala: scoring conversations,
+              running calibration sessions, analysing QA data for root causes
+              and building the training that closes the gaps.
+            </p>
+
+            <ul class="stats">
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-clock" /></svg>
+                6 years on IT service desks
               </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#work">Work</a>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-users" /></svg>
+                13 agents coached at Fido
               </li>
-              <li class="nav-item">
-                <a class="nav-link" href="/blog.html">Blog</a>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>
+                90%+ SLA compliance
               </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#footer">Contact</a>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-award" /></svg>
+                Zero security or audit findings
               </li>
             </ul>
+
+            <p>
+              <a class="btn btn-primary" href="Samuel_Akena_Resume.pdf" download>
+                Download CV
+                <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
+              </a>
+            </p>
           </div>
-        </nav>
 
-        <div class="hero">
-          <h1>I'm sammy! a <span>mern</span> stack web developer</h1>
+          <div class="about-side">
+            <dl class="card details">
+              <div>
+                <svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg>
+                <dt>Location</dt>
+                <dd>Kampala, Uganda</dd>
+              </div>
+              <div>
+                <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+                <dt>Email</dt>
+                <dd><a href="mailto:samuel.akena@debenox.com">samuel.akena@debenox.com</a></dd>
+              </div>
+              <div>
+                <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+                <dt>Phone</dt>
+                <dd><a href="tel:+256778498230">+256 778 498 230</a></dd>
+              </div>
+              <div>
+                <svg class="icon" aria-hidden="true"><use href="#i-linkedin" /></svg>
+                <dt>LinkedIn</dt>
+                <dd>
+                  <a href="https://www.linkedin.com/in/samuel-akena" rel="noopener"
+                    >linkedin.com/in/samuel-akena</a
+                  >
+                </dd>
+              </div>
+            </dl>
+
+            <figure class="card scorecard">
+              <figcaption>Team quality score at Fido</figcaption>
+              <p class="scorecard-value">95%</p>
+              <div
+                class="track"
+                role="img"
+                aria-label="Quality score rose from 80 percent to 95 percent"
+              >
+                <span class="track-fill"></span>
+                <span class="track-start"></span>
+              </div>
+              <p class="scorecard-note">
+                Up from 80%, through structured feedback and calibration across
+                13 agents.
+              </p>
+            </figure>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- About section-->
-
-    <section id="about">
-      <h2>I'm currently available for freelance work.</h2>
-      <div class="row">
-        <div class="col-lg-6 col-md-12">
-          <h3 class="about-me">
-            I'm a UI/UX designer & MERN fullstack developer based in Budapest,
-            Hungary. I have a passion for web design and love to create for web
-            and mobile devices.
-          </h3>
+      <!-- What I do -->
+      <section id="services" class="section section-alt">
+        <div class="container">
+          <header class="section-head center">
+            <p class="eyebrow">What I do</p>
+            <h2>How I improve support quality</h2>
+          </header>
+          <ul class="service-grid">
+            <li class="card service">
+              <svg class="icon icon-lg" aria-hidden="true"><use href="#i-shield" /></svg>
+              <h3>Quality assurance</h3>
+              <p>
+                Regular assessments of calls, chats and emails against service
+                standards, using QA scorecards and calibration.
+              </p>
+            </li>
+            <li class="card service">
+              <svg class="icon icon-lg" aria-hidden="true"><use href="#i-users" /></svg>
+              <h3>Training and onboarding</h3>
+              <p>
+                Targeted training sessions, onboarding materials, simulations
+                and assessments for new agents.
+              </p>
+            </li>
+            <li class="card service">
+              <svg class="icon icon-lg" aria-hidden="true"><use href="#i-headset" /></svg>
+              <h3>IT service desk</h3>
+              <p>
+                Incident and request management in ServiceNow and Active
+                Directory, aligned to ITIL.
+              </p>
+            </li>
+            <li class="card service">
+              <svg class="icon icon-lg" aria-hidden="true"><use href="#i-chart" /></svg>
+              <h3>Reporting and analysis</h3>
+              <p>
+                Weekly and monthly QA reports, trend and root-cause analysis,
+                and recommendations for process and training changes.
+              </p>
+            </li>
+          </ul>
         </div>
-        <div class="col-lg-6 col-md-12">
-          <img class="image-me" src="/images/sam.JPG" alt="" />
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Work history</p>
+            <h2>Experience</h2>
+          </header>
+
+          <ol class="roles">
+            <li class="card role role-current">
+              <div class="role-head">
+                <div>
+                  <h3>Quality Assurance Team Lead</h3>
+                  <p class="company">Fido, Uganda</p>
+                </div>
+                <p class="pill">Feb 2026 – Present</p>
+              </div>
+              <ul>
+                <li>
+                  Conduct regular quality assessments across calls, chats and
+                  emails for <strong>13 agents</strong>, measuring compliance
+                  with service standards and tone of voice.
+                </li>
+                <li>
+                  Evaluate agent performance using QA scorecards and give
+                  structured, evidence-based feedback, raising the team quality
+                  score from <strong>80% to 95%</strong>.
+                </li>
+                <li>
+                  Lead calibration sessions with team leads and supervisors to
+                  align evaluation criteria and keep scoring consistent.
+                </li>
+                <li>
+                  Analyze QA data to find trends and root causes behind quality
+                  or customer satisfaction issues, and recommend changes to
+                  processes, tools and training content.
+                </li>
+                <li>
+                  Design and deliver targeted training sessions and onboarding
+                  materials, simulations and assessments for new agents.
+                </li>
+                <li>
+                  Partner with Product, CX, Operations and Collections leads to
+                  update training after product or process changes.
+                </li>
+                <li>
+                  Produce weekly and monthly QA and training reports on
+                  findings, agent progress and improvement opportunities.
+                </li>
+              </ul>
+            </li>
+
+            <li class="card role">
+              <div class="role-head">
+                <div>
+                  <h3>Quality Assurance Analyst</h3>
+                  <p class="company">Fido, Uganda</p>
+                </div>
+                <p class="pill">Oct 2025 – Feb 2026</p>
+              </div>
+            </li>
+
+            <li class="card role">
+              <div class="role-head">
+                <div>
+                  <h3>Customer Support Representative</h3>
+                  <p class="company">Fido, Uganda</p>
+                </div>
+                <p class="pill">May 2025 – Mar 2026</p>
+              </div>
+            </li>
+
+            <li class="card role">
+              <div class="role-head">
+                <div>
+                  <h3>IT Service Desk and Quality Analyst</h3>
+                  <p class="company">Tata Consultancy Services, Budapest, Hungary</p>
+                </div>
+                <p class="pill">Feb 2019 – Feb 2024</p>
+              </div>
+              <ul>
+                <li>
+                  Resolved <strong>30+ incidents daily</strong> (600+ per month)
+                  across software, network and hardware via phone, email and
+                  chat, sustaining <strong>90%+ SLA compliance</strong>.
+                </li>
+                <li>
+                  Audited 30+ calls, chats and tickets monthly as Quality
+                  Analyst, identifying coaching and process improvements for the
+                  team.
+                </li>
+                <li>
+                  Administered access and permissions in Active Directory and
+                  ServiceNow for 100+ users, processing 100+ requests weekly
+                  with <strong>zero security or audit findings</strong>.
+                </li>
+                <li>
+                  Restored productivity within 1 hour on average by resolving
+                  software and printer issues for 100+ users.
+                </li>
+                <li>
+                  Escalated complex incidents to L2/L3 with complete
+                  documentation, <strong>cutting re-escalations by 75%</strong>.
+                </li>
+                <li>
+                  Authored 12+ ServiceNow knowledge articles per year to support
+                  self-service resolution.
+                </li>
+              </ul>
+            </li>
+
+            <li class="card role">
+              <div class="role-head">
+                <div>
+                  <h3>HR Assistant, Resource Management Group</h3>
+                  <p class="company">Tata Consultancy Services, Kochi, Kerala, India</p>
+                </div>
+                <p class="pill">Jan 2017 – Jan 2018</p>
+              </div>
+              <ul>
+                <li>
+                  Onboarded and trained <strong>~200 new joiners</strong> across
+                  10 induction cohorts, with 100% reaching independent
+                  productivity.
+                </li>
+                <li>Filled 100+ open positions by matching talent to project demand.</li>
+                <li>
+                  Managed allocation for 100+ associates, aligning learning and
+                  development programs to open requirements and lifting
+                  utilization to <strong>90%</strong>.
+                </li>
+              </ul>
+            </li>
+
+            <li class="card role">
+              <div class="role-head">
+                <div>
+                  <h3>Business Trainer (Volunteer)</h3>
+                  <p class="company">Norec, Addis Ababa, Ethiopia</p>
+                </div>
+                <p class="pill">Dec 2014 – Jun 2015</p>
+              </div>
+              <ul>
+                <li>Delivered entrepreneurship training to university students.</li>
+              </ul>
+            </li>
+
+            <li class="card role">
+              <div class="role-head">
+                <div>
+                  <h3>Vice President, Talent Manager</h3>
+                  <p class="company">AIESEC, Uganda Local Chapter</p>
+                </div>
+                <p class="pill">May 2012 – May 2014</p>
+              </div>
+            </li>
+          </ol>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Work section-->
+      <!-- Skills and education -->
+      <section id="skills" class="section section-alt">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Skills</p>
+            <h2>Tools and strengths</h2>
+          </header>
 
-    <section id="work">
-      <h2>Selected work</h2>
-      <a href="https://samuelakena.github.io/u-tube/">
-        <div class="row my-work">
-          <div class="col-12">
-            <h3>YouTube clone | Frontend designed with React.Js</h3>
-            <div class="card">
-              <img
-                src="/images/YT.png"
-                class="card-img-top"
-                alt="youtube clone"
-              />
+          <div class="skill-groups">
+            <div class="card skill-card">
+              <h3>IT service management</h3>
+              <ul class="chips">
+                <li>ServiceNow</li>
+                <li>ITIL</li>
+                <li>Active Directory</li>
+                <li>Incident Management</li>
+                <li>Request Management</li>
+                <li>Knowledge Management</li>
+                <li>SLA Management</li>
+              </ul>
+            </div>
+            <div class="card skill-card">
+              <h3>Technical</h3>
+              <ul class="chips">
+                <li>Windows 10</li>
+                <li>Windows Server 2022</li>
+                <li>Networking</li>
+                <li>Hardware &amp; Printer Support</li>
+                <li>MS Office</li>
+              </ul>
+            </div>
+            <div class="card skill-card">
+              <h3>Quality and support</h3>
+              <ul class="chips">
+                <li>QA Auditing</li>
+                <li>Escalation Management</li>
+                <li>Customer Support</li>
+                <li>Onboarding &amp; Training</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card education">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-book" /></svg>
+            <div>
+              <h3>Education</h3>
+              <p class="education-degree">
+                Bachelor of Business Administration and Management
+              </p>
+              <p class="education-school">
+                Uganda Martyrs University, Nkozi, 2011 – 2014
+              </p>
             </div>
           </div>
         </div>
-      </a>
-    </section>
+      </section>
 
-    <!-- Footer section -->
+      <!-- Contact -->
+      <section id="contact" class="contact">
+        <div class="container contact-inner">
+          <h2>Let’s work together</h2>
+          <p class="contact-lede">
+            Hiring for quality, training or a service desk? Send me a message
+            and I’ll get back to you.
+          </p>
+          <p>
+            <a class="btn btn-primary" href="mailto:samuel.akena@debenox.com">
+              Get in touch
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+            </a>
+          </p>
+          <p class="contact-email">samuel.akena@debenox.com</p>
+        </div>
+      </section>
+    </main>
 
-    <footer id="footer">
-      <h2>Let's connect Digitally</h2>
-      <a href="https://github.com/samuelakena"
-        ><i class="social-icon fab fa-github-square fa-2x"></i
-      ></a>
-      <a href="https://facebook.com/samirkaspaakena"
-        ><i class="social-icon fab fa-facebook-square fa-2x"></i
-      ></a>
-      <a href="https://twitter.com/SammyAkena"
-        ><i class="social-icon fab fa-twitter-square fa-2x"></i
-      ></a>
-      <a href="https://instagram.com/sammy_akena"
-        ><i class="social-icon fab fa-instagram-square fa-2x"></i
-      ></a>
-      <a href="mailto:samuel.akena@outlook.com"
-        ><i class="social-icon fas fa-envelope-square fa-2x"></i
-      ></a>
-
-      <p>&copy; copyright 2022 samuelakena</p>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <p class="brand-name">Samuel <span>Akena</span></p>
+          <p class="brand-sub">Quality Assurance Team Lead</p>
+        </div>
+        <p class="copyright">&copy; 2026 Samuel Akena. All rights reserved.</p>
+        <ul class="social">
+          <li>
+            <a
+              href="https://www.linkedin.com/in/samuel-akena"
+              rel="noopener"
+              aria-label="LinkedIn"
+            >
+              <svg class="icon" aria-hidden="true"><use href="#i-linkedin" /></svg>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:samuel.akena@debenox.com" aria-label="Email">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+            </a>
+          </li>
+          <li>
+            <a href="tel:+256778498230" aria-label="Phone">
+              <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
     </footer>
   </body>
 </html>
